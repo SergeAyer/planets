@@ -1,0 +1,27 @@
+{
+  "name": "planets-api",
+  "version": "0.0.1",
+  "description": "Simple API delivering information about planets for demonstrating the OpenAPI specification",
+  "main": "index.js",
+  "scripts": {
+    "prestart": "npm install",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "openapi"
+  ],
+  "license": "Unlicense",
+  "private": true,
+  "dependencies": {
+    "body-parser": "^1.20.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.1",
+    "express-openapi-validator": "^4.13.8"
+  },
+  "devDependencies": {},
+  "eslintConfig": {
+    "env": {
+      "node": true
+    }
+  }
+}
