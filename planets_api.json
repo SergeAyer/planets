@@ -1,0 +1,35 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Planets API",
+    "description": "Simple API delivering information about planets for demonstrating the OpenAPI specification",
+    "version": "0.0.1"
+  },
+  "paths": {
+    "/planets": {
+      "get": {
+        "operationId": "allPlanets",
+        "summary": "List all planets",
+        "description": "Returns a list of all the planets of our solar system",
+        "tags": [
+          "planets"
+        ],
+        "responses": {
+          "200": {
+            "description": "Planets in a list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/planetInList"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
