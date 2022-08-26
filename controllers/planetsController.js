@@ -31,6 +31,6 @@ exports.onePlanet = (req, res) => {
     throw error;
   }
   else {
-    res.send(detailedPlanetList[req.params.planetId]);
+    res.send(detailedPlanetList[req.params.planetId - 1]);
   }
 };

@@ -9,6 +9,10 @@
     {
       "url": "http://localhost:8080",
       "description": "Sample server running locally"
+    },
+    {
+      "url": "http://appint03.tic.heia-fr.ch:8080",
+      "description": "Sample server running at HEIA-FR"
     }
   ],
   "paths": {
