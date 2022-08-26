@@ -1,5 +1,5 @@
 {
-  "openapi": "3.1.0",
+  "openapi": "3.0.3",
   "info": {
     "title": "Planets API",
     "description": "Simple API delivering information about planets for demonstrating the OpenAPI specification",
@@ -22,7 +22,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/planetInList"
+                    "$ref": "./schemas/planet_in_list_schema.json"
                   }
                 }
               }

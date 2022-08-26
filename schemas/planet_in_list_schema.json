@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of planet",
+      "example": "Earth"
+    },
+    "position": {
+      "type": "number",
+      "description": "Order in place from the Sun",
+      "example": 3
+    }
+  }
+}
