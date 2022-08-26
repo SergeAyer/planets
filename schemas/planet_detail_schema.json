@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of planet",
+      "example": "Earth"
+    },
+    "position": {
+      "type": "number",
+      "description": "Order in place from the Sun",
+      "example": 3
+    },
+    "confirmed_moons": {
+      "type": "number",
+      "description": "Number of confirmed moons",
+      "example": 3
+    },
+    "provisional_moons": {
+      "type": "number",
+      "description": "Number of provisional moons",
+      "example": 1
+    }
+  }
+}
