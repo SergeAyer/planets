@@ -26,8 +26,8 @@ exports.onePlanet = (req, res) => {
   ];
   if (req.params.planetId < 1 || req.params.planetId > detailedPlanetList.length) {
     let error = new Error();
-    error.statusCode = 404;
-    error.statusMessage = "Invalid planet id";
+    error.status = 404;
+    error.message = "Invalid planet id";
     throw error;
   }
   else {
