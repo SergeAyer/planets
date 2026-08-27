@@ -11,5 +11,9 @@
       "description": "Order in place from the Sun",
       "example": 3
     }
-  }
+  },
+  "required": [
+    "name",
+    "position"
+  ]
 }

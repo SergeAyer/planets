@@ -1,15 +1,19 @@
 {
   "type": "object",
   "properties": {
-    "statusCode": {
+    "status": {
       "type": "number",
       "description": "error code",
       "example": 404
     },
-    "statusMessage": {
+    "message": {
       "type": "string",
       "description": "detailed error description",
       "example": "The specified resource was not found"
     }
-  }
+  },
+  "required": [
+    "status",
+    "message"
+  ]
 }
